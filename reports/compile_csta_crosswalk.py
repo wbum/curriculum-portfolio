@@ -38,7 +38,7 @@ COURSES = {
     "acs_i": ("Advanced Computer Science I", "ACS_I/ACS_I_CSTA_2026_Crosswalk.md"),
     "wdd_i": ("Web Design & Development I", "WDD_I/WDD_I_CSTA_2026_Crosswalk.md"),
     "dgd_i": ("Digital Game Development I", "DGD_I/DGD_I_CSTA_2026_Crosswalk.md"),
-    "cet": ("Computer Engineering Technology", "CET/CET_CSTA_2026_Crosswalk.md"),
+    "cet": ("Computer Education Technology", "CET/CET_CSTA_2026_Crosswalk.md"),
 }
 
 # ✓ taught explicitly, ◐ touched but not to full depth, ✗ not addressed.

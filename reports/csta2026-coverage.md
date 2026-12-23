@@ -50,7 +50,7 @@ Each course targets at most one specialty area. Coverage outside a course's own 
 | Advanced Computer Science I | 46 | 37 | 6 | 3 | 2026-07-13 | verified — the 11 partials drilled to day-plan level; statuses below reflect… |
 | Web Design & Development I | 54 | 10 | 15 | 29 | 2026-07-16 | first pass — statuses verified against the Course Redesign master doc (per-u… |
 | Digital Game Development I | 55 | 23 | 8 | 24 | 2026-07-16 | first pass — statuses verified against the course overview's per-unit standa… |
-| Computer Engineering Technology | 54 | 18 | 17 | 19 | 2026-07-16 | first pass — statuses verified against block overviews + day maps (90-day bu… |
+| Computer Education Technology | 54 | 18 | 17 | 19 | 2026-07-16 | first pass — statuses verified against block overviews + day maps (90-day bu… |
 
 ## Where the four courses overlap
 
